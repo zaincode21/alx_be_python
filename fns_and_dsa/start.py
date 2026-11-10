@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def calculate_area(length, width):
     """Calculates the area of a rectangle."""
     area = length * width
